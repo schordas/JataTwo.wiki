@@ -1,10 +1,10 @@
 Welcome to the JataTwo wiki!
 
 #Conventions
-##File Names
+###File Names
 File names are all lower case, words are separated by underscores. Example: example_file.coffee
 
-##Variable Names
+###Variable Names
 For JavaScript and CoffeeScript variable names are CamelCase. Example: exampleVariable.
 For CSS variable names, words are separated by a dash. Example: example-variable.
 
