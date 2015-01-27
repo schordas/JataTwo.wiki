@@ -39,6 +39,7 @@ Not that you need them, just thought I'd source them here.
 *update branch lists
 
 `git branch -a or git branch -r`
+
 then
 
 `git remote update`
