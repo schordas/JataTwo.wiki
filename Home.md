@@ -32,11 +32,11 @@ Not that you need them, just thought I'd source them here.
 
 `git branch -D <local branch>`
 
-*delete remote branch
+* delete remote branch
 
 `git push origin :<remote branch (w/o origin/)>`
 
-*update branch lists
+* update branch lists
 
 `git branch -a or git branch -r`
 
@@ -48,18 +48,18 @@ then
 
 `git remote prune origin`
 
-*checkout remote branch
+* checkout remote branch
 
 `git checkout -b <local branch> origin/<remote branch>`
 
 
-*checkout a local commit (revert changes)
+* checkout a local commit (revert changes)
 reference: http://stackoverflow.com/questions/2007662/rollback-to-an-old-commit-using-git
-*to checkout into the current branch
+* to checkout into the current branch
 
 `git checkout <commit>`
 
-*to checkout into a new branch
+* to checkout into a new branch
 
 `git checkout <commit> -b <branchname>`
 
