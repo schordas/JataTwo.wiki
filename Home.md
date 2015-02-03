@@ -17,6 +17,12 @@ For CSS variable names, words are separated by a dash. Example: example-variable
 * Make frequent, small commits. 
 * Don't delete meteor packages if you can avoid it. Try to ensure the meteor package you intend to download is exactly what you need before downloading. 
 
+##Useful Info
+#Database
+* run `meteor` in the meteor app
+ * open new terminal window and run `meteor mongo`
+* proceed database operation with `db.data.`
+
 #Useful Git Commands
 Not that you need them, just thought I'd source them here.
 
