@@ -23,7 +23,7 @@ For CSS variable names, words are separated by a dash. Example: example-variable
  * open new terminal window and run `meteor mongo`
 * proceed database operation with `db.data.`
 * To upload data use the following command
- * mongoimport --db meteor --collection data --file <file_name>.csv --type csv --headerline -h localhost:3001
+`mongoimport --db meteor --collection data --file <file_name>.csv --type csv --headerline -h localhost:3001`
 
 #Useful Git Commands
 Not that you need them, just thought I'd source them here.
